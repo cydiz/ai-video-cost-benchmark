@@ -1,0 +1,11 @@
+{
+  "name": "ai-video-cost-benchmark",
+  "version": "1.0.0",
+  "description": "Open per-clip AI video cost dataset (15 live models), zero-dependency Node.js CLI calculator, and unedited same-photo MP4 benchmark logs.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test scripts/calc-clip-cost.test.mjs",
+    "list": "node scripts/calc-clip-cost.mjs --list"
+  }
+}
