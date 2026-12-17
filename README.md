@@ -12,20 +12,20 @@ Interactive 8-language calculator: https://mindforgeai.app/ai-video-cost-per-cli
 
 | Model | Billing Mode | Resolutions | Configured Rate | Typical Clip Cost | Clips per `$10` Pack | Max Refs | Durations |
 |---|---|---|---|---|---|---|---|
-| **MiniMax H3** | Fixed tier | `SD` | `5s=10 / 10s=20 / 15s=30 cr` | `5s SD` = **10 cr (`$0.10`)** | **100** | 2 | `5, 10, 15s` |
+| **[MiniMax H3](https://mindforgeai.app/minimax-h3)** | Fixed tier | `SD` | `5s=10 / 10s=20 / 15s=30 cr` | `5s SD` = **10 cr (`$0.10`)** | **100** | 2 | `5, 10, 15s` |
 | **PinkCherry H3** | Fixed tier | `SD` | `5s=10 / 10s=20 / 15s=30 cr` | `5s SD` = **10 cr (`$0.10`)** | **100** | 2 | `5, 10, 15s` |
-| **Seedance 2.0 Fast** | Per-second | `480p / 720p` | `12 / 26 cr/s` | `5s 480p` = **60 cr (`$0.60`)** · `720p` = **130 cr (`$1.30`)** | 16 / 7 | 2 | `5, 10s` |
+| **Seedance 2.0 Fast** | Per-second | `480p / 720p` | `12 / 26 cr/s` | `5s 480p` = **60 cr (`$0.60`)** · `720p` = **130 cr (`$1.30`)** | 16 / 7 | 2 | `4–15s` |
 | **[HappyWan (Wan 4.0)](https://mindforgeai.app/happywan-ai-video)** | Per-second | `480p / 720p / 1080p` | `14 / 26 / 52 cr/s` | `5s 480p` = **70 cr (`$0.70`)** · `720p` = **130 cr (`$1.30`)** · `1080p` = **260 cr (`$2.60`)** | 14 / 7 / 3 | **6** | **2–45s** (`21:9` incl.) |
 | **Hailuo 2.3** | Per-second | `768p / 1080p` | `18 / 26 cr/s` | `5s 768p` = **90 cr (`$0.90`)** · `1080p` = **130 cr (`$1.30`)** | 11 / 7 | 1 | `5, 6, 10s` |
 | **Veo 3.1 Lite** | Fixed clip (text only) | `720p / 1080p` | `96 / 144 cr (8s)` | `8s 720p` = **96 cr (`$0.96`)** · `1080p` = **144 cr (`$1.44`)** | 10 / 6 | 0 | `8s` |
-| **MAGI-2** | Per-second | `1080p` | `20 cr/s` | `5s 1080p` = **100 cr (`$1.00`)** | 10 | **6** | `5, 10s` |
+| **MAGI-2** | Per-second | `1080p` | `20 cr/s` | `5s 1080p` = **100 cr (`$1.00`)** | 10 | **6** | `4–30s` |
 | **MiniMax H3 Pro** | Per-second | `768p / 2K` | `20 / 32 cr/s` | `5s 768p` = **100 cr (`$1.00`)** · `2K` = **160 cr (`$1.60`)** | 10 / 6 | 2 | `5, 10s` |
 | **Wan 2.7** | Per-second | `720p / 1080p` | `22 / 36 cr/s` | `5s 720p` = **110 cr (`$1.10`)** · `1080p` = **180 cr (`$1.80`)** | **9** / 5 | 2 | `4–15s` |
 | **Kling 3.0** | Per-second (audio / silent) | `720p / 1080p` | `32 / 42 cr/s` (silent `ceil(2/3)`) | `5s 720p silent` = **110 cr (`$1.10`)** · `audio` = **160 cr (`$1.60`)** | 9 / 6 | 2 | `5, 10s` |
 | **Kling 4.0** | Per-second | `720p / 1080p` | `28 / 40 cr/s` | `5s 720p` = **140 cr (`$1.40`)** · `1080p` = **200 cr (`$2.00`)** | 7 / 5 | 2 | `4–15s` |
 | **Vidu Q3 Pro** | Per-second | `720p / 1080p` | `38 / 42 cr/s` | `5s 720p` = **190 cr (`$1.90`)** · `1080p` = **210 cr (`$2.10`)** | 5 / 4 | 2 | `4–16s` |
 | **Veo 3.1 Fast** | Per-second | `720p / 1080p` | `24 / 34 cr/s` | `8s 720p` = **192 cr (`$1.92`)** · `1080p` = **272 cr (`$2.72`)** | 5 / 3 | 2 | `4, 6, 8s` |
-| **Seedance 2.5** | Per-second | `480p / 720p / 1080p` | `30 / 65 / 165 cr/s` | `5s 720p` = **325 cr (`$3.25`)** · `1080p` = **825 cr (`$8.25`)** | 3 / 1 | **6** | `5, 10s` |
+| **[Seedance 2.5](https://mindforgeai.app/seedance-2-5-ai-video)** | Per-second | `480p / 720p / 1080p` | `30 / 65 / 165 cr/s` | `5s 720p` = **325 cr (`$3.25`)** · `1080p` = **825 cr (`$8.25`)** | 3 / 1 | **6** | `4–30s` |
 | **Veo 3.1** | Per-second | `720p / 1080p` | `52 / 68 cr/s` | `8s 720p` = **416 cr (`$4.16`)** · `1080p` = **544 cr (`$5.44`)** | 2 / 1 | 2 | `4, 6, 8s` |
 
 ---
@@ -69,10 +69,19 @@ Full log & SHA-256 verified raw files: [`benchmarks/canon-eos-r-same-photo.md`](
 
 ---
 
-## 4. Live Tools & Multilingual Cost Calculators
+## 4. Upcoming Model Tracker *(Not Yet in JSON/CSV Billing Dataset)*
 
-- **Free No-Sign-Up 5s Image-to-Video Preview** (blank prompt works for photos, corner watermark, shared daily guest pool):
-  - English: https://mindforgeai.app/free-image-to-video-no-signup
+- **Seedance 2.6 & Seedance 2.6 Flash** *(announced Dec 16, 2026 by ByteDance Volcano Engine at FORCE 2026; exact API credit rates TBD — not added to the 15-model live billing dataset until independently verified)*:
+  - Detailed side-by-side tracker: [`benchmarks/seedance-2-6-vs-live-peers.md`](benchmarks/seedance-2-6-vs-live-peers.md)
+  - Live integration page: https://mindforgeai.app/seedance-2-6-ai-video · [中文](https://mindforgeai.app/zh/seedance-2-6-ai-video)
+
+---
+
+## 5. Live Tools & Multilingual Cost Calculators
+
+- **Free No-Sign-Up 5s Preview** (1 free clip daily, subtle corner watermark):
+  - Free AI Video (EN): https://mindforgeai.app/free-ai-video
+  - Image-to-Video (EN): https://mindforgeai.app/free-image-to-video-no-signup
   - 日本語: https://mindforgeai.app/ja/free-image-to-video-no-signup
   - 中文: https://mindforgeai.app/zh/free-image-to-video-no-signup
   - Español / Português / 한국어 / Deutsch / Français: `/es/`, `/pt/`, `/ko/`, `/de/`, `/fr/`
@@ -80,6 +89,12 @@ Full log & SHA-256 verified raw files: [`benchmarks/canon-eos-r-same-photo.md`](
   - English: https://mindforgeai.app/ai-video-cost-per-clip
   - 日本語: https://mindforgeai.app/ja/ai-video-cost-per-clip
   - 中文: https://mindforgeai.app/zh/ai-video-cost-per-clip
+- **Pay-As-You-Go & Duration / Workflow Guides (EN / ZH):**
+  - Pay-as-you-go (no subscription): https://mindforgeai.app/pay-as-you-go-ai-video-generator · [中文](https://mindforgeai.app/zh/pay-as-you-go-ai-video-generator)
+  - 10-second AI video: https://mindforgeai.app/10-second-ai-video-generator · [中文](https://mindforgeai.app/zh/10-second-ai-video-generator)
+  - 30-second single-pass AI video (up to 45s): https://mindforgeai.app/30-second-ai-video-generator · [中文](https://mindforgeai.app/zh/30-second-ai-video-generator)
+  - Multi-reference video (up to 6 images): https://mindforgeai.app/reference-to-video · [中文](https://mindforgeai.app/zh/reference-to-video)
+  - MiniMax H3 (5s/10s/15s): https://mindforgeai.app/minimax-h3 · [中文](https://mindforgeai.app/zh/minimax-h3)
 - **HappyWan (Wan 4.0 Standard, 2–45s, 6 refs, `21:9`):**
   - English: https://mindforgeai.app/happywan-ai-video
   - 中文: https://mindforgeai.app/zh/happywan-ai-video
