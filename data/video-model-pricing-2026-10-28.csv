@@ -1,8 +1,8 @@
 id,name,billing_type,resolutions,durations,max_refs,ratios,default_res,sample_sec,sample_credits,sample_usd,clips_per_10usd,notes
-"minimax-h3","MiniMax H3","fixed_h3","SD","5|10|15","2","16:9|9:16","SD","5","10","0.10","100","Fixed-tier Studio SD pricing; also powers the separate free no-sign-up 5s silent MP4 preview (corner watermark, shared daily guest pool)."
+"minimax-h3","MiniMax H3","fixed_h3","SD","5|10|15","2","16:9|9:16","SD","5","10","0.10","100","Fixed-tier Studio SD pricing (30 free trial credits on sign-up); also powers the separate free no-sign-up 5s MP4 preview (no watermark, native audio, shared daily limits apply)."
 "pinkcherry-h3","PinkCherry H3","fixed_h3","SD","5|10|15","2","16:9|9:16","SD","5","10","0.10","100","Community H3 fine-tune on fixed SD tiers."
 "happywan","HappyWan (Wan 4.0 Standard)","per_second","480p|720p|1080p","2-45s","6","16:9|9:16|1:1|4:3|3:4|21:9","720p","2","52","0.52","19","Integer clip durations 2–45s per single output, 6 aspect ratios incl. 21:9 widescreen, up to 6 reference images."
-"wan-2-7","Wan 2.7","per_second","720p|1080p","4|5|8|10|15","2","16:9|9:16|1:1|4:3|3:4","720p","4","88","0.88","11","5 aspect ratios, start & end frames; lowest-cost 5s 720p watermark-free upgrade (110 cr = $1.10, 9 clips per $10 pack)."
+"wan-2-7","Wan 2.7","per_second","720p|1080p","4|5|8|10|15","2","16:9|9:16|1:1|4:3|3:4","720p","4","88","0.88","11","5 aspect ratios, start & end frames; lowest-cost 5s 720p HD upgrade (110 cr = $1.10, 9 clips per $10 pack)."
 "kling-4-0","Kling 4.0","per_second","720p|1080p","4|5|8|10|15","2","16:9|9:16|1:1","720p","4","112","1.12","8","3 aspect ratios, start & end frames."
 "kling-3-0","Kling 3.0","per_second_audio_optional","720p|1080p","5|10","2","16:9|9:16|1:1","720p","5","160","1.60","6","Per-second audio rates; silent mode uses ceil(2/3) of the per-second audio rate (720p silent = 22 cr/s, 1080p silent = 28 cr/s)."
 "veo-3-1-lite","Veo 3.1 Lite","fixed_clip","720p|1080p","8","0","16:9|9:16","720p","8","96","0.96","10","Fixed 8-second text-only clip (0 image references)."

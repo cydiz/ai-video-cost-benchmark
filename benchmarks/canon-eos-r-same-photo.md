@@ -14,13 +14,13 @@ All test clips listed below are **unedited raw MP4 outputs** recorded from live 
 
 | Metric | MiniMax H3 (Free Guest / SD Tier) | Veo 3.1 Fast Official (Studio Paid Tier) |
 |---|---|---|
-| **Recorded Output** | `5.17s`, `896×512` (16:9), silent H.264 MP4 | `8.00s`, `1280×720` (16:9), MP4 |
+| **Recorded Output** | `5.17s`, `896×512` (16:9), silent H.264 MP4 *(archived Dec 10, 2026 test)* | `8.00s`, `1280×720` (16:9), MP4 |
 | **Raw Unedited MP4** | https://mindforgeai.app/case-studies/canon-eos-r/original.mp4 | https://mindforgeai.app/case-studies/veo-fast-camera/result.mp4 |
 | **Sampled Frames Sheet** | https://mindforgeai.app/case-studies/canon-eos-r/frames.jpg | https://mindforgeai.app/case-studies/veo-fast-camera/frames.jpg |
-| **Watermark** | Subtle lower-right `MindForgeAI.app` watermark (free guest preview) | No `MindForgeAI.app` watermark in 3 sampled frames |
+| **Watermark** | Archived Dec 10 clip had lower-right `MindForgeAI.app` watermark under prior policy; **as of Dec 18, 2026, free MiniMax H3 previews export with no watermark and native audio** | No `MindForgeAI.app` watermark in 3 sampled frames |
 | **Lettering & Geometry** | `Canon` / `EOS` / `R` stayed legible across 6 sampled frames | Lettering stayed legible at `0s`, `4s`, and `7.96s` |
 | **Honest Limitation Noted** | Top/bottom white negative space cropped from frame 1 — add extra white padding around e-commerce stills | Camera body rotates slightly near `7.96s` despite locked-view prompt |
-| **Configured Studio Credit Cost** | Free 5s no-sign-up guest preview (shared daily pool) or `10 cr` (`$0.10`) in Studio | `192 cr` (`$1.92` at `$0.01/cr` via `$10 / 1,000 cr` pack) |
+| **Configured Studio Credit Cost** | Free 5s no-sign-up guest preview (no watermark, native audio, shared daily limits) or `10 cr` (`$0.10`) in Studio (`30` free trial credits on sign-up) | `192 cr` (`$1.92` at `$0.01/cr` via `$10 / 1,000 cr` pack) |
 
 ---
 

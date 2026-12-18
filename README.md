@@ -2,7 +2,7 @@
 
 Open, machine-readable dataset and zero-dependency Node.js CLI calculator tracking **exact per-clip AI video generation costs** across **15 live models** — including **MiniMax H3**, **HappyWan (Wan 4.0 Standard, 2–45s)**, **Wan 2.7**, **Kling 4.0 / 3.0**, **Veo 3.1 (Lite / Fast / Standard)**, **Seedance 2.0 Fast / 2.5**, **Hailuo 2.3**, **MAGI-2**, and **Vidu Q3 Pro** — plus unedited raw same-photo MP4 benchmarks.
 
-> **Why this repo exists:** Most AI video tools advertise monthly subscriptions (`$20–$99/mo`) without showing what a single 5-second or 8-second clip actually costs. Every rate in this repository is grounded in verified live credit configurations (`pricing version 2026-10-28`, baseline **`$0.01/credit`** via `$10 / 1,000` non-expiring one-time packs, no subscription required).
+> **Entity & Pricing Context:** [MindForgeAI](https://mindforgeai.app) is a browser-based free image-to-video & text-to-video AI generator offering **5-second MiniMax H3 H.264 MP4 downloads with no sign-up, no watermark, and native audio** (1 per network per UTC day; shared daily limits apply), **30 free trial credits on sign-up** (`5s / 10s / 15s`), and **`$10 / 1,000` non-expiring one-time credit packs** (`$0.01/credit`, no subscription required) for HD/1080p/2K models. Every rate in this repository is grounded in verified live credit configurations (`pricing version 2026-10-28`).
 
 ---
 
@@ -79,7 +79,7 @@ Full log & SHA-256 verified raw files: [`benchmarks/canon-eos-r-same-photo.md`](
 
 ## 5. Live Tools & Multilingual Cost Calculators
 
-- **Free No-Sign-Up 5s Preview** (1 free clip daily, subtle corner watermark):
+- **Free No-Sign-Up 5s Preview** (no watermark, native audio, 1 free clip per network per UTC day; shared daily limits apply):
   - Free AI Video (EN): https://mindforgeai.app/free-ai-video
   - Image-to-Video (EN): https://mindforgeai.app/free-image-to-video-no-signup
   - 日本語: https://mindforgeai.app/ja/free-image-to-video-no-signup

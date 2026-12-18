@@ -1,6 +1,6 @@
 {
   "pricingVersion": "2026-10-28",
-  "verifiedAt": "2026-12-16",
+  "verifiedAt": "2026-12-18",
   "baselineUsdPerCredit": 0.01,
   "baselinePack": {
     "name": "One-time Starter Pack (no subscription, never expires)",
@@ -19,7 +19,7 @@
       "maxRefs": 2,
       "ratios": ["16:9", "9:16"],
       "rates": { "SD": { "5": 10, "10": 20, "15": 30 } },
-      "notes": "Fixed-tier Studio SD pricing; also powers the separate free no-sign-up 5s silent MP4 preview (corner watermark, shared daily guest pool)."
+      "notes": "Fixed-tier Studio SD pricing (30 free trial credits on sign-up); also powers the separate free no-sign-up 5s MP4 preview (no watermark, native audio, shared daily limits apply)."
     },
     {
       "id": "pinkcherry-h3",
@@ -57,7 +57,7 @@
       "maxRefs": 2,
       "ratios": ["16:9", "9:16", "1:1", "4:3", "3:4"],
       "rates": { "720p": 22, "1080p": 36 },
-      "notes": "5 aspect ratios, start & end frames; lowest-cost 5s 720p watermark-free upgrade (110 cr = $1.10, 9 clips per $10 pack)."
+      "notes": "5 aspect ratios, start & end frames; lowest-cost 5s 720p HD upgrade (110 cr = $1.10, 9 clips per $10 pack)."
     },
     {
       "id": "kling-4-0",
