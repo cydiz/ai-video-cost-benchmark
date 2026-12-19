@@ -61,7 +61,7 @@ Machine-readable files:
 
 Full log & SHA-256 verified raw files: [`benchmarks/canon-eos-r-same-photo.md`](benchmarks/canon-eos-r-same-photo.md)
 
-- **Dec 19, 2026 live no-sign-up follow-up (`MiniMax H3 5.17s`, no watermark + native AAC LC 32 kHz stereo audio, `854,772 B`):** https://mindforgeai.app/case-studies/canon-eos-r-20261219/original.mp4 · [6-frame sheet](https://mindforgeai.app/case-studies/canon-eos-r-20261219/frames.jpg) (`SHA-256: ee41e759096b1e8a7bf9610bd2142286c1bac5fdce8bffb3eefaa020f749abd4`)
+- **Dec 19, 2026 live no-sign-up follow-up (`MiniMax H3 5.17s`, no watermark + native AAC LC 32 kHz stereo audio, `854,772 B`):** https://mindforgeai.app/case-studies/canon-eos-r-20261219/original.mp4 · [6-frame sheet](https://mindforgeai.app/case-studies/canon-eos-r-20261219/frames.jpg) · [YouTube 1080p raw test](https://youtu.be/4sKDTibUQgU) (`SHA-256: ee41e759096b1e8a7bf9610bd2142286c1bac5fdce8bffb3eefaa020f749abd4`)
 - **Side-by-side raw MP4 test (`MiniMax H3 5.17s` vs `Veo 3.1 Fast 8.00s`):** https://mindforgeai.app/minimax-h3-vs-veo-3-1
 - **Key honest findings:**
   - `Canon` / `EOS` / `R` body text remained legible across sampled frames on both models.
